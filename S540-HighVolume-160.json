@@ -291,7 +291,7 @@
       "input-to-sidechain": -80.01,
       "link-to-input": -80.01,
       "link-to-sidechain": -80.01,
-      "output-gain": 0.0,
+      "output-gain": 2.0,
       "sidechain-to-input": -80.01,
       "sidechain-to-link": -80.01,
       "stereo-split": false,
