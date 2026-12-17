@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Effects
+Comment=Load audio effects at login
+Exec=/usr/bin/easyeffects --gapplication-service
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
