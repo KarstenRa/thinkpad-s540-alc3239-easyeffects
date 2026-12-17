@@ -18,7 +18,7 @@ The processing chain in `S540-HighVolume-160.json` is:
 
 1. **High-pass filter:** 160 Hz, `x4` slope. Reduces low-frequency energy that makes the small speakers rattle at higher playback levels.
 2. **Bass enhancer:** bypassed. Harmonic bass enhancement was tested but increased rattling at louder levels.
-3. **Multiband compressor:** compression is enabled for the lowest band only (threshold `-24 dB`, ratio `2.5:1`, 50 ms attack, 200 ms release). This reduces bass peaks without compressing the whole signal.
+3. **Multiband compressor:** compression is enabled for the lowest band only (threshold `-24 dB`, ratio `2.5:1`, 50 ms attack, 200 ms release). Its +2 dB output gain adds modest loudness before the limiter, while reducing bass peaks without compressing the whole signal.
 4. **Limiter:** `-2 dB` threshold, 4 ms lookahead, and 2/8 ms attack/release. This limits digital peaks; it cannot protect a physically damaged speaker.
 
 The profile targets a tinny, rattling sound from the internal speakers. Testing found that a higher high-pass cutoff and low-band compression reduced the rattle; adding synthetic bass harmonics made it worse. The trade-off is less deep bass. This is a subjective starting point, not a measured calibration or a replacement for a vendor driver.
